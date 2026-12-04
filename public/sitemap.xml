@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc></url>
+  <url><loc>/iot</loc></url>
+  <url><loc>/cybersecurity</loc></url>
+  <url><loc>/ui-ux</loc></url>
+  <url><loc>/web-development</loc></url>
+  <url><loc>/mobile-development</loc></url>
+  <url><loc>/game-development</loc></url>
+  <url><loc>/networking</loc></url>
+  <url><loc>/databases</loc></url>
+  <url><loc>/software-engineering</loc></url>
+  <url><loc>/ai-development</loc></url>
+  <url><loc>/quiz</loc></url>
+  <url><loc>/journey</loc></url>
+  <url><loc>/compare</loc></url>
+  <url><loc>/dictionary</loc></url>
+  <url><loc>/challenges</loc></url>
+  <url><loc>/projects</loc></url>
+  <url><loc>/career-center</loc></url>
+  <url><loc>/qr-codes</loc></url>
+</urlset>
